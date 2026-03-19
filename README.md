@@ -64,5 +64,7 @@ This project is programmed using the **Arduino IDE**. You will need to install t
 * **ESP32 Power Management:** Servos draw high current. Wiring the servo to the 3.3V pin causes the ESP32 to crash (brownout). It must be wired to the `VIN` (5V bypass) pin when powered by a USB bank.
 * **Hardware Troubleshooting:** Testing individual components (like running a standalone LCD script) is critical before integrating them into the master code.
 
+![Image](https://github.com/user-attachments/assets/61b92c15-904b-4947-a9fc-dfc4f046e9c5)
+
 ---
 *Created for the IoT / Prototyping Course 2026*
