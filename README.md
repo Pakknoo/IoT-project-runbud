@@ -2,6 +2,8 @@
 
 RunBud is an IoT-enabled smart bag designed to eliminate running distractions. Users set a distance goal via a web interface, place their phone inside the bag, and a servo-driven mechanism locks it securely. The bag continuously tracks real-world movement using a GPS module and only unlocks once the user has completed their target distance!
 
+![Image](https://github.com/user-attachments/assets/751282d5-b10e-476a-b442-a26ca668589a)
+
 ## ✨ Features
 * **Real-Time GPS Tracking:** Uses a Neo-6M (or similar) GPS module to track user movement.
 * **Anti-Drift Algorithm:** Custom software logic that filters out GPS "white noise" and multipath errors to ensure only genuine running distance is counted.
