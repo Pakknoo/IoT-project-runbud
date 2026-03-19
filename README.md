@@ -39,6 +39,8 @@ RunBud is an IoT-enabled smart bag designed to eliminate running distractions. U
 | | GND | `GND` | |
 | | IN / OUT | `Pin 4` | Active LOW (`INPUT_PULLUP`) |
 
+![Image](https://github.com/user-attachments/assets/f030aa11-3df8-48aa-8206-25da32f5adc1)
+
 ## 💻 Software & Libraries
 This project is programmed using the **Arduino IDE**. You will need to install the following libraries via the Library Manager:
 * `TinyGPSPlus` (by Mikal Hart) - For parsing GPS NMEA data.
