@@ -61,6 +61,8 @@ This project is programmed using the **Arduino IDE**. You will need to install t
 5. **Lock & Run:** Place the phone in the bag. The LCD will count down 15 seconds, the servo will lock, and the run begins!
 6. **Unlock:** The bag will automatically unlock when the target distance is reached, or if the physical emergency stop button is pressed.
 
+![Image](https://github.com/user-attachments/assets/9008a556-5983-4b15-9ead-8a9244b1fb26)
+
 ## 🧠 Lessons Learned
 * **GPS Drift:** GPS modules can "drift" significantly when stationary or indoors. We solved this by implementing a 30-meter movement threshold and a 30-second time interval before calculating distance changes.
 * **ESP32 Power Management:** Servos draw high current. Wiring the servo to the 3.3V pin causes the ESP32 to crash (brownout). It must be wired to the `VIN` (5V bypass) pin when powered by a USB bank.
